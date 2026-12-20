@@ -1,0 +1,162 @@
+@import "tailwindcss";
+
+@theme {
+  --font-chicano: "Glyptic DJR", "Glyptic", "Cinzel", Georgia, serif;
+  --font-brush: "Kaushan Script", cursive;
+  --font-display: "Barlow Condensed", "Barlow", sans-serif;
+  --font-sans: "Barlow", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-obsidian: #050506;
+  --color-smoke: #0b0b0d;
+  --color-charcoal: #111114;
+  --color-graphite: #18181c;
+  --color-hairline: #26262c;
+  --color-chalk: #f3f1ed;
+  --color-ash: #a6a39d;
+  --color-crimson: #e02826;
+  --color-crimson-btn: #c81e1e;
+  --color-crimson-hover: #dc2626;
+}
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body {
+  background-color: #000000;
+  color: #f3f1ed;
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+.font-chicano {
+  font-family: var(--font-chicano);
+  font-weight: 800;
+}
+
+.font-brush {
+  font-family: var(--font-brush);
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-tabular {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Glyptic DJR-inspired "GUATYES" brand mark: white on top, grey below, subtle red highlight hint */
+.chicano-brand {
+  font-family: var(--font-chicano);
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #f4f4f5;
+  background: linear-gradient(180deg, #ffffff 0%, #f4f4f5 30%, #a1a1aa 70%, #52525b 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  filter:
+    drop-shadow(0 2px 4px rgba(0, 0, 0, 0.95))
+    drop-shadow(1px 1px 0px rgba(220, 38, 38, 0.28))
+    drop-shadow(0 0 6px rgba(220, 38, 38, 0.16));
+}
+
+.chicano-brand-hero {
+  font-family: var(--font-chicano);
+  font-weight: 900;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  line-height: 0.96;
+  color: #f4f4f5;
+  background: linear-gradient(180deg, #ffffff 0%, #f4f4f5 30%, #a1a1aa 70%, #52525b 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  filter:
+    drop-shadow(0 5px 14px rgba(0, 0, 0, 0.95))
+    drop-shadow(1.5px 1.5px 0px rgba(220, 38, 38, 0.3))
+    drop-shadow(0 0 10px rgba(220, 38, 38, 0.18));
+}
+
+/* Crisp, high-clarity saturated tattoo photography with restored crimson red outline frames */
+.tattoo-glow-photo {
+  filter: contrast(1.08) saturate(1.12);
+}
+
+.tattoo-cutout-photo {
+  filter: contrast(1.05) saturate(1.08);
+}
+
+.tattoo-glow-frame {
+  box-shadow:
+    0 0 0 1px rgba(220, 38, 38, 0.62),
+    0 0 18px rgba(220, 38, 38, 0.2),
+    0 12px 32px rgba(0, 0, 0, 0.85);
+}
+
+.tattoo-glow-frame:hover {
+  box-shadow:
+    0 0 0 1.5px rgba(224, 40, 38, 0.95),
+    0 0 28px rgba(220, 38, 38, 0.34),
+    0 16px 40px rgba(0, 0, 0, 0.95);
+}
+
+/* Artist portrait monochrome blending seamlessly into dark distressed background */
+.artist-bw-photo {
+  filter: grayscale(100%) contrast(1.18) brightness(0.92);
+}
+
+/* Distressed subtle black texture overlay */
+.distressed-texture {
+  background-image:
+    radial-gradient(ellipse at 20% 25%, rgba(255, 255, 255, 0.045) 0%, transparent 52%),
+    radial-gradient(ellipse at 82% 72%, rgba(255, 255, 255, 0.035) 0%, transparent 50%),
+    radial-gradient(ellipse at 50% 50%, rgba(255, 255, 255, 0.02) 0%, rgba(0, 0, 0, 0.82) 78%),
+    url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.88' numOctaves='4' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.22'/%3E%3C/svg%3E");
+  background-size: auto, auto, auto, 240px 240px;
+}
+
+/* Transparent sections letting the distressed black + smoke + emblem watermark show cleanly */
+.ink-smoke-bg,
+.ink-smoke-soft,
+.section-veil {
+  background-color: transparent;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Strict monochrome dark scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #000000;
+}
+::-webkit-scrollbar-thumb {
+  background: #2b2b30;
+  border-radius: 2px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #73737a;
+}
