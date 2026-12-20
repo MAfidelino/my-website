@@ -1,0 +1,6 @@
+{
+  "name": "GUATYES",
+  "description": "GUATYES Tattoo & Piercing Studio — custom blackwork, realism, fine-line tattoos, curated body piercings, online booking, and studio management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
